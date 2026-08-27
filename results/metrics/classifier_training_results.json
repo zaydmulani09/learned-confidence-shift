@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 1,
+    "training_time_sec": 81.05765271186829,
+    "best_val_acc": 0.981166660785675,
+    "final_val_acc": 0.981166660785675,
+    "test_acc": 0.9837999939918518,
+    "param_count": 206922
+  },
+  {
+    "seed": 2,
+    "training_time_sec": 75.61036252975464,
+    "best_val_acc": 0.9798333048820496,
+    "final_val_acc": 0.9798333048820496,
+    "test_acc": 0.9818999767303467,
+    "param_count": 206922
+  },
+  {
+    "seed": 3,
+    "training_time_sec": 88.99913239479065,
+    "best_val_acc": 0.9838333129882812,
+    "final_val_acc": 0.9838333129882812,
+    "test_acc": 0.9828000068664551,
+    "param_count": 206922
+  }
+]

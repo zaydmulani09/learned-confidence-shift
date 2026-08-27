@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded datasets (re-downloaded automatically by torchvision on first run)
+data_cache/
+
+# Run logs (transient; not part of the tracked scientific record)
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE metadata
+.vscode/
+.idea/
+*.swp

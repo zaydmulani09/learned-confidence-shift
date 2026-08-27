@@ -1,0 +1,122 @@
+[
+  {
+    "seed": 1,
+    "ablation": "uncertainty_only",
+    "in_dim": 20,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9174026056010258,
+    "epochs_trained": 27
+  },
+  {
+    "seed": 1,
+    "ablation": "logits_probs",
+    "in_dim": 20,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9734317846920999,
+    "epochs_trained": 30
+  },
+  {
+    "seed": 1,
+    "ablation": "representation_only",
+    "in_dim": 128,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9847339720315644,
+    "epochs_trained": 30
+  },
+  {
+    "seed": 1,
+    "ablation": "full",
+    "in_dim": 168,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9802470932197498,
+    "epochs_trained": 26
+  },
+  {
+    "seed": 2,
+    "ablation": "uncertainty_only",
+    "in_dim": 20,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9117592134517275,
+    "epochs_trained": 21
+  },
+  {
+    "seed": 2,
+    "ablation": "logits_probs",
+    "in_dim": 20,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9751130395900917,
+    "epochs_trained": 30
+  },
+  {
+    "seed": 2,
+    "ablation": "representation_only",
+    "in_dim": 128,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9856576165468538,
+    "epochs_trained": 30
+  },
+  {
+    "seed": 2,
+    "ablation": "full",
+    "in_dim": 168,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9831674702357867,
+    "epochs_trained": 30
+  },
+  {
+    "seed": 3,
+    "ablation": "uncertainty_only",
+    "in_dim": 20,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9195607097138097,
+    "epochs_trained": 30
+  },
+  {
+    "seed": 3,
+    "ablation": "logits_probs",
+    "in_dim": 20,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9704296789170007,
+    "epochs_trained": 30
+  },
+  {
+    "seed": 3,
+    "ablation": "representation_only",
+    "in_dim": 128,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9821254194362469,
+    "epochs_trained": 30
+  },
+  {
+    "seed": 3,
+    "ablation": "full",
+    "in_dim": 168,
+    "pool_size": 60000,
+    "confidence_train_size": 48000,
+    "confidence_val_size": 12000,
+    "best_val_auroc": 0.9822283964166887,
+    "epochs_trained": 30
+  }
+]

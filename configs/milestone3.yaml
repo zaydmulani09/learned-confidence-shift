@@ -1,0 +1,57 @@
+seed_list: [1, 2, 3]
+device: cpu
+
+classifier:
+  epochs: 3
+  batch_size: 128
+  lr: 0.001
+  optimizer: adam
+  train_size: 54000
+  val_size: 6000
+
+confidence:
+  hidden1: 128
+  hidden2: 64
+  dropout: 0.2
+  epochs: 30
+  batch_size: 128
+  lr: 0.001
+  patience: 5
+  val_fraction: 0.2
+  weight_decay: 0.0
+
+mc_dropout:
+  # Reduced from a larger value for CPU tractability given the number of
+  # eval conditions (5 methods x multiple shift severities x 3 seeds).
+  # Documented as a configured parameter per spec (not a hidden shortcut).
+  n_passes: 10
+
+shifts:
+  seen:
+    gaussian_noise:
+      severities: [0.1, 0.2, 0.3]
+    rotation:
+      severities: [15, 30, 45]
+    blur:
+      severities: [1, 2, 3]
+  unseen:
+    contrast:
+      severities: [0.3, 0.5, 0.7]
+    occlusion:
+      severities: [4, 8, 12]
+
+temperature_scaling:
+  max_iter: 50
+  lr: 0.01
+
+bootstrap:
+  n_resamples: 1000
+  ci: 0.95
+
+ablations:
+  - uncertainty_only
+  - logits_probs
+  - representation_only
+  - full
+
+output_dir: results
