@@ -1,4 +1,4 @@
-# Milestone 3 — Learned Confidence Under Unseen Distribution Shift
+# Milestone 3: Learned Confidence Under Unseen Distribution Shift
 
 Research question: does a learned confidence estimator trained on a limited
 set of distribution shifts (Gaussian noise, rotation, blur) generalize its
@@ -76,7 +76,7 @@ on confidence-validation AUROC.
 
 **OOD** (locked, evaluation-only): Fashion-MNIST.
 
-## Known spec resolution — 168-dim feature vector
+## Known spec resolution: 168-dim feature vector
 
 The source specification names 13 single-pass statistics but only
 enumerated 11, leaving the total ambiguous between 166 and 168
@@ -92,13 +92,13 @@ statistics are **top-3 margin (p1 − p3)** and **sum of logits**, giving
 4. top-2 probability
 5. top-3 probability
 6. top-2 margin
-7. **top-3 margin (p1 − p3)** — added to resolve the ambiguity
+7. top-3 margin (p1 − p3): added to resolve the ambiguity
 8. maximum logit
 9. minimum logit
 10. mean logit
 11. logit standard deviation
 12. logit range
-13. **sum of logits** — added to resolve the ambiguity
+13. sum of logits: added to resolve the ambiguity
 
 ## Data leakage controls
 
@@ -119,7 +119,7 @@ It performed roughly comparably to baselines on contrast but degraded
 substantially on high-severity occlusion, and was weaker than MSP/entropy
 for OOD detection (OOD AUROC: learned 0.966 vs. entropy 0.985, MSP 0.980).
 This is what this specific experiment demonstrates on this classifier,
-these shift types, and these severities — it is not a claim that learned
+these shift types, and these severities. It does not show that learned
 confidence estimation is universally inferior to simple baselines.
 
 Full metrics, ablations, bootstrap CIs, and the complete audit trail are
@@ -129,5 +129,5 @@ and `results/metrics/milestone3_raw.json`.
 **CRA note**: "Confidence Robustness Area" is reported in the results as
 an **internal project-defined proxy** (ratio of aggregate unseen-shift to
 aggregate seen-shift error AUROC, `scripts/summarize_results.py`), not a
-standard, externally established metric — no formal CRA definition was
+standard, externally established metric; no formal CRA definition was
 supplied in the original specification.
